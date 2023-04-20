@@ -1,1 +1,2 @@
-[Access Link to Google play without mobile apps ](https://debeatzgh.page.link/Server)
+Build personal assets and monetization funnels with tech business tools and ideas for beginners.
+# [Sign in ](https://debeatzgh.page.link/hustle)
