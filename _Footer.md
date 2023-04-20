@@ -1,0 +1,1 @@
+[Access Link to Google play without mobile apps ](https://debeatzgh.page.link/Server)
