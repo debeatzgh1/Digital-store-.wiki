@@ -1,0 +1,1 @@
+[All in one single platform ](https://debeatzgh.page.link/Server)
