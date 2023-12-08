@@ -111,7 +111,7 @@ Side hustles allow you to earn extra money aside from your normal monthly salari
 Are you looking for the best tools and ideas to build and boost your side hustle?
 Get more ideas with digimartgh.
 
-READ BLOG 
+READ BLOG [GET FREE TOOLS AND IDEAS ](https://github.com/debeatzgh1/Digital-store-/issues/10#issue-1852729525)
 
 
 Tech business tools and ideas.
@@ -157,4 +157,3 @@ READ MORE ON OUR WEBSITE
 Business tools and ideas for beginners.
 Build personal assets from the scratch with business tools and ideas for startups, students and parents. 
 
-READ BLOG
