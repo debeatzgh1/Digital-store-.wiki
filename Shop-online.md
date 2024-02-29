@@ -26,9 +26,8 @@ Order now ⬇️
 
 [Jumia Nigeria ](https://kol.jumia.com/api/click/link/bfbde450-efd8-4cca-8a45-b5f1cadf0e57/04d86bb6-75c6-4e9f-9935-e28a3e42da17)  [Jumia Tunisia ](https://kol.jumia.com/api/click/link/bfbde450-efd8-4cca-8a45-b5f1cadf0e57/20a168d9-93df-43ae-8ec0-1da3309e6c7c) Shop 
 
-[Alibaba ](https://x.alibaba.com/AvonBY?ck=activity)     claim gifts on AliExpress 
+[Alibaba ](https://x.alibaba.com/AvonBY?ck=activity)     
 
 [Buy softwares ](https://www.amazon.com/b?_encoding=UTF8&tag=debeatzgh05-20&linkCode=ur2&linkId=0ed8e46fa47f531789d97dc21febb731&camp=1789&creative=9325&node=229534)   [shop Digital collectibles](https://www.amazon.com/b?_encoding=UTF8&tag=debeatzgh05-20&linkCode=ur2&linkId=4915150020f14e1e8d91179dfa2b4157&camp=1789&creative=9325&node=9003130011)
 
-
-VISIT STORE
+[Shop Now ](https://shoutout.wix.com/so/7aOti0Fzg?languageTag=en)
