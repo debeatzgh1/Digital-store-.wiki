@@ -21,7 +21,7 @@ Are you New to the use of modern day technology to improve lives and productivit
 
 Are you looking for a place to build personal assets from scratch?
 
-Read more about Digital store 
+# [Try Digital store ](https://github.com/debeatzgh1/Digital-store-/issues/6)
 
 
 
