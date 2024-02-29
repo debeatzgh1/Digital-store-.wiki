@@ -87,7 +87,7 @@ In this modern day, the way of investment is currently changing with the help of
 But how can you also adjust to the use of modern tools and ideas to invest?
 Tech business tools and ideas give you everything you need to create and build personal assets and businesses.
 
-Get ideas 
+# [Get ideas ](https://github.com/debeatzgh1/Digital-store-/issues/8)
 
 
 
