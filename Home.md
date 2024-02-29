@@ -79,7 +79,7 @@ Side hustles allow you to earn extra money aside from your normal monthly salari
 Are you looking for the best tools and ideas to build and boost your side hustle?
 Get more ideas with digimart.
 
-READ More 
+# [Read more ](https://github.com/debeatzgh1/Digital-store-/issues/7)
 
 
 Online Business Tools and ideas. 
