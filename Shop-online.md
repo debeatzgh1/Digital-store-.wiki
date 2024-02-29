@@ -5,9 +5,7 @@ Redeem code
 
 </div><h2 dir="ltr" style="line-height:1.3800000000000001;margin-top:24.0pt;margin-bottom:0.0pt;"><span style="font-size:16.0pt;font-family:Quicksand,sans-serif;color:#ffffff;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><span style="display:inline-block;position:relative;width:100px;"></span></span></h2><p dir="ltr" style="line-height:1.2;text-align: center;margin-top:20.0pt;margin-bottom:0.0pt;"><a href="https://github.com/debeatzgh1/Digital-store-/issues/9" style="text-decoration:none;"><span style="font-size:42.0pt;font-family:'PT Sans Narrow',sans-serif;color:#1155cc;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:underline;-webkit-text-decoration-skip:none;text-decoration-skip-ink:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">About this store&nbsp;</span></a></p>Redeem shopping vouchers on AliExpress. 
 Get free shopping coupons and apply them on any products you purchase on AliExpress. 
-
-Redeem code 
-
+# [Redeem codes ](https://a.aliexpress.com/_EH6M5FB)
 
 
 
