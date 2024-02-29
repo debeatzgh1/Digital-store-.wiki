@@ -103,7 +103,7 @@ Order online
 Are you looking for a place to buy home appliances, digital products and services, hardware and software products?
 Shop online from a Digital store and get shopping vouchers, free shipping and delivery worldwide. 
 
-Visit shop 
+# [Visit shop](https://github.com/debeatzgh1/Digital-store-/issues/9)
 
 
 Business tools and ideas for beginners.
