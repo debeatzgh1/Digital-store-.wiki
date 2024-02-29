@@ -94,7 +94,7 @@ Get ideas
 Inside tech.
 Learn how to improve lives and productivity with modern days technology tools and ideas. 
 
-learn how 
+# [Learn how ](https://github.com/debeatzgh1/Digital-store-/issues/10)
 
 
 
