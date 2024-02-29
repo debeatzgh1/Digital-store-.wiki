@@ -109,7 +109,7 @@ Visit shop
 Business tools and ideas for beginners.
 Build personal assets from the scratch with business tools and ideas for startups, students and parents. 
 
-READ more 
+# [Read more ](https://github.com/debeatzgh1/Digital-store-/issues/10)
 
 
 [Browse more tools and ideas](https://docs.google.com/document/d/1BUx5CWKKv_7kFhBIC0wZLTCLziYksa0G/edit?usp=drivesdk&ouid=116845182021782803040&rtpof=true&sd=true)
