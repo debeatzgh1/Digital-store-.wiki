@@ -51,7 +51,7 @@ We always make sure you are protected Online to get everything done from your co
 This article explains how we use the data and information we receive from our product user and website visitors.
 Your data may include phone contact, emails, address, location and files you upload on our forms or platforms. 
 
-Read Your data privacy 
+# [Your data privacy ](https://github.com/Digital-creators-hub/dev-tools/issues/18)
 
 
 Build your own dream website or blog with ease!
