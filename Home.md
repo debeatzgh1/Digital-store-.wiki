@@ -25,7 +25,7 @@ Are you looking for a place to build personal assets from scratch?
 
 
 
-Our products & services. 
+# our products & services.
 Through technology digital business and products are now contributing to the progress of businesses and human life.
 Digital products such as:
 Websites.
@@ -43,7 +43,7 @@ Etc. Are some few major ways Digital products and businesses are contributing to
 # [View products and services ](https://linkup.top/debeatzgh)
 
 
-Your data & privacy. 
+# your data & privacy. 
 To get everything done from your comfort zone means you are securely protected in every activity.
 We want to help you get everything done easily Online from your comfort zone.
 We always make sure you are protected Online to get everything done from your comfort zone.
@@ -53,7 +53,7 @@ Your data may include phone contact, emails, address, location and files you upl
 # [Your data privacy ](https://github.com/Digital-creators-hub/dev-tools/issues/18)
 
 
-Build your own dream website or blog with ease!
+# Build your own dream website or blog with ease!
 
 Access Link to business listing, free and premium templates designed to fit your profession and business or brand. 
 
@@ -63,7 +63,7 @@ You can list your business on Google maps and search, create personal Websites o
 
 Creating and editing your website at any time and anywhere on any device is easy on this platform.
 
-Design e-commerce, educational Websites, google business sites at any time and anywhere.
+# Design e-commerce, educational Websites, google business sites at any time and anywhere.
 
 You can place orders for any of your professional websites, blogs, business listing, e-commerce website, and CRM using our catalog. 
 
@@ -72,8 +72,7 @@ You can place orders for any of your professional websites, blogs, business list
 
 
 
-
-Side hustle tools & ideas. 
+# side hustle tools & ideas. 
 Side hustles allow you to earn extra money aside from your normal monthly salaries.
 Are you looking for the best tools and ideas to build and boost your side hustle?
 Get more ideas with digimart.
@@ -81,7 +80,7 @@ Get more ideas with digimart.
 # [Read more ](https://github.com/debeatzgh1/Digital-store-/issues/7)
 
 
-Online Business Tools and ideas. 
+# online Business Tools and ideas. 
 In this modern day, the way of investment is currently changing with the help of technology.
 But how can you also adjust to the use of modern tools and ideas to invest?
 Tech business tools and ideas give you everything you need to create and build personal assets and businesses.
@@ -90,22 +89,21 @@ Tech business tools and ideas give you everything you need to create and build p
 
 
 
-Inside tech.
+# Inside tech.
 Learn how to improve lives and productivity with modern days technology tools and ideas. 
 
 # [Learn how ](https://github.com/debeatzgh1/Digital-store-/issues/10)
 
 
 
-
-Order online 
+# Order online 
 Are you looking for a place to buy home appliances, digital products and services, hardware and software products?
 Shop online from a Digital store and get shopping vouchers, free shipping and delivery worldwide. 
 
 # [Visit shop](https://github.com/debeatzgh1/Digital-store-/issues/9)
 
 
-Business tools and ideas for beginners.
+# Business tools and ideas for beginners.
 Build personal assets from the scratch with business tools and ideas for startups, students and parents. 
 
 # [Read more ](https://github.com/debeatzgh1/Digital-store-/issues/10)
