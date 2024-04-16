@@ -24,4 +24,6 @@ Since you dreamed it means you can design it to fit your dream, order now or cop
 # Install Digital store apps to help you access what matters most on n Digital store. 
 
 * ## [Install order and delivery app ](https://www.appsheet.com/newshortcut/d58c6ab3-d07f-4167-bf6f-99cbfb06fd0e)
+
+## [Install CRM ](https://www.appsheet.com/newshortcut/b5f7829b-8e0f-4805-ad38-f6bf5a0d460f)
 # [Install/Build your app](https://github.com/Digital-creators-hub/dev-tools/issues/1)
