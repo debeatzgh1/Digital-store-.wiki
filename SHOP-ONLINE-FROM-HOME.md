@@ -1,4 +1,4 @@
-I have partnered with top trending brands and shops trusted by millions worldwide to give you the best online shopping solution.
+Digital store partnered with top trending brands and shops trusted by millions worldwide to give you the best online shopping solution.
 
 On Digital stores you can buy online from your  favorite brand and stores and get free shipping and delivery when you make purchases on this site.
 
