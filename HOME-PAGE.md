@@ -10,3 +10,4 @@
 # [Side hustle tools and ideas for startups ](https://github.com/debeatzgh1/Digital-store-/issues/6)
 
 # [Read more without ads on premium ](https://github.com/orgs/Digital-creators-hub/projects/2/views/1)
+# [Digital store gist ](https://gist.github.com/debeatzgh1/98cf571e21881f4a39560503988861d3?permalink_comment_id=5030813#gistcomment-5030813)
