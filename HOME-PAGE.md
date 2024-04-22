@@ -2,7 +2,7 @@
 
 # **[Report or create issues ](https://github.com/Digital-creators-hub/How-to-use-this-project-)**
 
-# **[Products and services ](https://github.com/debeatzgh1/Order-Products-Services-)**
+# **[Products and services ](https://github.com/debeatzgh1/Digital-store-products-and-services-repository-)**
 
 # [Use chat GPT on Digital store ](https://github.com/Digital-creators-hub/How-to-use-this-project-/issues/1)
 
