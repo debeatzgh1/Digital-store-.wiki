@@ -1,3 +1,5 @@
+# [Read Digital store gist ](https://gist.github.com/debeatzgh1/98cf571e21881f4a39560503988861d3)
+
 About Digital store: [Digital store] is your one-stop shop for [Software and hardware products. I'm passionate about providing [what makes your products special] and helping you find the perfect [product] for your [lifestyle/need].
 Get the following done on the Digital store without hassle.
 Shop online from home.
